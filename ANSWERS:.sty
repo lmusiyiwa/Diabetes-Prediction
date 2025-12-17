@@ -1,0 +1,24 @@
+ANSWERS:
+1. What is the model trying to predict?
+The model is designed to predict whether a patient has diabetes or not. The target 
+variable is called Outcome, where 1 means the patient is diabetic and 0 means they are 
+not. It uses health-related features such as glucose levels, blood pressure, BMI, insulin
+, and skin thickness to make this prediction.
+
+2. What do the results tell you?
+The logistic regression model achieved reasonable performance, with accuracy, precision,
+recall, and F1-score showing that it can correctly classify many patients. The confusion
+matrix highlights both correct predictions and some errors, while the ROC curve shows the
+model has a fair ability to distinguish between diabetic and non-diabetic cases. The 
+decision tree feature importance confirms that glucose and BMI are the strongest 
+predictors, which aligns with medical knowledge. Overall, the results suggest the model
+is useful for identifying patterns in the data but is not flawless.
+
+3. Is this model good enough for use in health settings?
+No — not yet. While the model performs reasonably well for an educational project, 
+healthcare applications require very high reliability and clinical validation. 
+Misclassifications could lead to serious consequences, such as failing to diagnose 
+diabetes or incorrectly labeling a healthy patient. Before being used in real-world 
+health settings, the model would need further refinement, testing across diverse 
+populations, and integration with medical expertise. At this stage, it is best seen as 
+a learning tool rather than a clinical decision-making system.
